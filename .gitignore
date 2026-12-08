@@ -1,0 +1,16 @@
+# Visual Studio files
+.vs/
+
+# Build output
+**/bin/
+**/obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Generated files
+*.cache
+*.vsidx
+*.db-shm
+*.db-wal
